@@ -2,6 +2,8 @@
 
 Give shoppers a better look at a new product before investing in a large catalog. This official PHP 3D Generation API client turns a description or product photos into a GLB file. Use a background worker for catalog imports and the [3D studio](https://app.cormak.app/3d) for hands-on review.
 
+[Compare a text-based model with the photo workflow below](https://cormak-group.gitlab.io/3d/) in the Cormak API field guide.
+
 ## Image to 3D from a product photo
 
 Run `composer require cormak/3d` with PHP 8.2+ and cURL.
