@@ -55,3 +55,8 @@ Use a server-side SDK to track generation jobs from your application. Choose the
 | --- | --- | --- |
 | Video | [PHP guide](https://cormak.app/developers/php-ai-video-generator) · [Source](https://github.com/ecabpro-sudo/cormak-video-php) · [Composer](https://packagist.org/packages/cormak/video) | [Python SDK](https://github.com/ecabpro-sudo/cormak-video) |
 | 3D | [PHP guide](https://cormak.app/developers/php-ai-3d-generator) · [Source](https://github.com/ecabpro-sudo/cormak-3d-php) · [Composer](https://packagist.org/packages/cormak/3d) | [Python SDK](https://github.com/ecabpro-sudo/cormak-3d) |
+
+## Practical guides
+
+- [Add a review queue for generated 3D products in Laravel](guides/laravel.md)
+- [Turn product photos into a GLB and check the result in PHP](guides/photo.md)
